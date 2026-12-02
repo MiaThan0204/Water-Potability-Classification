@@ -14,13 +14,6 @@ The file `water_potability.csv` is included in this repository.
 - water_potability.csv: dataset
 - README.md
 
-# Methodology
-- Exploratory data analysis: missing values, duplicates, distributions, outliers, correlations, and class balance.
-- Stratified 80/20 training/test split with random_state=42.
-- Median imputation fitted on training data only; standardization for Logistic Regression, KNN, and SVM.
-- Models: Logistic Regression (max_iter=1000), Decision Tree (max_depth=5), KNN (k=5), Random Forest (100 trees), and SVM (RBF kernel).
-- A separate validation subset (20% of the training set) is used for Logistic Regression and Decision Tree loss plots.
-
 # How to Run
 1. Download or clone this repository. Remember to leep Final Project.ipynb and water_potability.csv in the same folder.
 2. Install Python 3.10 and the required packages:
