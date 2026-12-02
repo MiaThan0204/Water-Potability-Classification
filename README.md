@@ -12,7 +12,7 @@ The file `water_potability.csv` is included in this repository.
 # Repository structure
 - Project.ipynb
 - water_potability.csv: dataset
-- `README.md`: this file
+- README.md
 
 # Methodology
 - Exploratory data analysis: missing values, duplicates, distributions, outliers, correlations, and class balance.
